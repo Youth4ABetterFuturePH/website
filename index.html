@@ -305,6 +305,49 @@ main.leaving{opacity:0;transform:translateY(10px);}
 </style>
 
 
+<style>
+/* Phone and tablet refinements */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+.fr input,.fr textarea{font-size:1rem;}
+
+@media(max-width:1024px){
+  .menu-btn{display:block;width:44px;height:44px;}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#0a0e1a;border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 24px 40px rgba(0,0,0,.55);flex-direction:column;align-items:flex-start;padding:1rem var(--gr) 1.5rem var(--gl);gap:0;}
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.8rem 0;font-size:1rem;}
+  .nav-links a.active:not(.nav-cta){box-shadow:none;border-left:3px solid var(--red);padding:.8rem 0 .8rem .75rem;}
+  .nav-links a.nav-cta{margin-top:.75rem;padding:.8rem 1.75rem;}
+}
+
+@media(max-width:768px){
+  section{padding-block:3.75rem;}
+  #s-home{padding-top:7.5rem;padding-bottom:4rem;}
+  .view:not(#v-home) > section:first-child{padding-top:7rem;}
+  .hero-tag{border-radius:16px;line-height:1.5;}
+  .hero-actions{flex-direction:column;}
+  .hero-actions .btn,.tease-cta .btn,.ibt .btn{width:100%;text-align:center;padding:1rem 1.5rem;}
+  .tease-cta{display:block;}
+  .ibt{display:block;}
+  .sh br{display:none;}
+  .sh{margin-bottom:1rem;}
+  .goal-top{margin-bottom:2rem;}
+  .prog-head{margin-top:3.5rem;}
+  .stat-grid,.tease-grid,.go-grid,.sem-grid,.pillars,.inv-grid{margin-top:2rem;}
+  .mission-box{padding:2rem 1.5rem;}
+  .stat-n{font-size:4rem;}
+  .fc a{display:inline-block;padding:.5rem 0;}
+  .foot-inner{margin-bottom:2rem;}
+  footer{padding-block:3rem 2rem;}
+}
+
+/* Touch screens: no hover effects that stay stuck after a tap */
+@media (hover:none){
+  .gc:hover,.ivc:hover,.stat-card:hover,.sem-card:hover,.tease:hover,.go:hover,.team-card:hover,.pillar:hover,.icard:hover,.mod:hover,.fmt:hover{transform:none!important;box-shadow:none!important;border-color:var(--border)!important;}
+  .gc::after,.ivc::after,.stat-card::after{transform:scaleX(1);}
+  .social-icon:hover{transform:none;}
+  .btn:hover,.nav-links a.nav-cta:hover{transform:none;}
+}
+</style>
 <header>
   <div class="hdr">
     <a class="logo-wrap" href="#home">
