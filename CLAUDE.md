@@ -14,7 +14,9 @@ The entire website is a **single static HTML file** (`index.html`) with no build
 /
 ├── index.html   # The entire website (HTML + CSS + JS in one file)
 ├── CNAME        # GitHub Pages custom domain: kpsmk.org
-└── CLAUDE.md    # This file
+├── CLAUDE.md    # This file
+└── .claude/
+    └── settings.json  # Claude Code plugins enabled for this project (not part of the site)
 ```
 
 There are no `node_modules`, `package.json`, build configs, or test files. This is intentional — the site is pure vanilla web technology.
