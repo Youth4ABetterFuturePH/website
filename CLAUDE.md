@@ -74,8 +74,8 @@ Each page is a `<div class="view" id="v-NAME">` containing one or more `<section
 |--------------|---------------|-------------------------------------------------------------------------|
 | `#home`      | `#v-home`     | `#s-home` (hero), `#s-problem` (stats), `#s-goal`, `#s-teaser` (seminar photos), `#s-explore` (links to other pages) |
 | `#seminars`  | `#v-seminars` | `#s-seminars`: seminar cards for each school, the five Money Moves     |
-| `#about`     | `#v-about`    | `#s-about`: mission, team, vision/story/beliefs                         |
-| `#work`      | `#v-work`     | `#s-work`: pillars, core modules, delivery formats, outcomes            |
+| `#about`     | `#v-about`    | `#s-about`: mission, team, vision/story/nonprofit status, five values   |
+| `#work`      | `#v-work`     | `#s-work`: pillars, core modules, delivery formats, promises to partner schools, outcomes |
 | `#involved`  | `#v-involved` | `#s-involved`: volunteer, partner, sponsor, social links                |
 | `#contact`   | `#v-contact`  | `#s-contact`: email and the contact form                                |
 
@@ -182,8 +182,8 @@ Pill-shaped, lift `translateY(-2px)` on hover. On mobile, hero/CTA buttons go fu
 | `.go`          | Home "Where to next?"    | whole card is a link; `.go-arrow` |
 | `.sem-card`    | Seminars                 | `.photo` + `.sem-body` + `.sem-meta` pills |
 | `.team-card`   | About → team             | `.avatar` (img) + `.tinfo` (`h4`, `.role`, `p`) |
-| `.icard`       | About → vision/story/beliefs | red left border |
-| `.pillar`, `.mod`, `.fmt` | How We Work   | pillars, modules (red left border), formats |
+| `.icard`       | About → vision/story/nonprofit (`.icards`) and values (`.vals`) | red left border |
+| `.pillar`, `.mod`, `.fmt` | How We Work   | pillars, modules (red left border), formats and school promises |
 | `.ivc`         | Get Involved             | `.ibt` button row |
 
 Shared look: `background: rgba(255,255,255,.03)`, `1px solid var(--border)`, 14–20px radius, hover lift with a soft red shadow. Transitions list specific properties (transform, box-shadow, border-color, background-color) at 250–300ms. **Never use `transition: all`.**
@@ -214,8 +214,11 @@ Seminar photos are base64 JPEGs stored as CSS variables in the second `<style>` 
 - Organization name: **Youth 4 A Better Future PH** (full) or **KPSMK** (short).
 - Contact email (used everywhere: Get Involved buttons, contact page, footer, form): **`kpsmk25@gmail.com`**.
 - Social: LinkedIn (`linkedin.com/company/youth-4-a-better-future-ph`), Instagram (`@kpsmk_ph`), TikTok (`@kpsmk25`). Links appear in the Get Involved "Spread the Word" card and the footer.
-- Team (About page): Ronnie Alava Jr. (Co-Founder & CEO), Patrick Mendoza (COO), Micah Baltisoto (Director).
+- Team (About page): Ronnie Alava Jr. (Co-Founder & Executive Director), Patrick Mendoza (Co-Founder & Director), Micah Baltisoto (Director).
 - Seminars (summer 2026): Tigbinan National High School and Manila Bicol South Road Academy; 350+ students; the five Money Moves: Spend Smart, Save First, Store Safely, Grow It, Guard It.
+- Mission, vision, values, titles and the promises to partner schools follow the organization's constitution. Don't cite the constitution on the site or say it has been adopted until the team confirms it is signed.
+- Programs run mainly through partner schools. Don't advertise formats that aren't running yet (community pop-ups, digital lessons, after-school programs).
+- Only publish student names, photos or school names with the school's permission.
 - Tone: inspirational, mission-driven, professional but approachable.
 
 ---
